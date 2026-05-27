@@ -1,0 +1,33 @@
+2026-05-27 22:46:51,725 [INFO] EyeMouse.main: Initialising Eye Controlled Virtual Mouse …
+2026-05-27 22:46:51,725 [INFO] EyeMouse.main: Screen resolution: 1440×900
+2026-05-27 22:46:54,230 [INFO] EyeMouse.main: Camera opened: 640×480 @ 30 fps
+2026-05-27 22:46:54,314 [INFO] EyeMouse.main: All subsystems ready.
+2026-05-27 22:46:54,314 [INFO] EyeMouse.main: No calibration found. Press 'C' to calibrate for best accuracy.
+2026-05-27 22:46:54,314 [INFO] EyeMouse.main: Starting main loop. Press 'Q' in the camera window to quit.
+2026-05-27 22:47:01,788 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:02,789 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:03,790 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:04,792 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:05,794 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:06,795 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:07,796 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:08,798 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:09,799 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:10,801 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:11,802 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:12,804 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:13,804 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:20,677 [INFO] EyeMouse.main: Initialising Eye Controlled Virtual Mouse …
+2026-05-27 22:47:20,679 [INFO] EyeMouse.main: Screen resolution: 1440×900
+2026-05-27 22:47:22,996 [INFO] EyeMouse.main: Camera opened: 640×480 @ 30 fps
+2026-05-27 22:47:23,020 [INFO] EyeMouse.main: All subsystems ready.
+2026-05-27 22:47:23,020 [INFO] EyeMouse.main: No calibration found. Press 'C' to calibrate for best accuracy.
+2026-05-27 22:47:23,020 [INFO] EyeMouse.main: Starting main loop. Press 'Q' in the camera window to quit.
+2026-05-27 22:47:24,073 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-27 22:47:30,721 [INFO] EyeMouse.main: Single blink → left click
+2026-05-27 22:47:40,264 [INFO] EyeMouse.main: Single blink → left click
+2026-05-27 22:47:43,330 [INFO] EyeMouse.main: Single blink → left click
+2026-05-27 22:47:53,294 [INFO] EyeMouse.main: Single blink → left click
+2026-05-27 22:48:08,786 [INFO] EyeMouse.main: Single blink → left click
+2026-05-27 22:48:15,963 [INFO] EyeMouse.main: Shutting down …
+2026-05-27 22:48:16,090 [INFO] EyeMouse.main: Goodbye.

@@ -1,0 +1,32 @@
+2026-05-25 21:56:54,436 [INFO] EyeMouse.main: Initialising Eye Controlled Virtual Mouse …
+2026-05-25 21:56:54,436 [INFO] EyeMouse.main: Screen resolution: 1440×900
+2026-05-25 21:56:59,023 [INFO] EyeMouse.main: Camera opened: 640×480 @ 30 fps
+2026-05-25 21:56:59,133 [INFO] EyeMouse.main: All subsystems ready.
+2026-05-25 21:56:59,133 [INFO] EyeMouse.main: No calibration found. Press 'C' to calibrate for best accuracy.
+2026-05-25 21:56:59,133 [INFO] EyeMouse.main: Starting main loop. Press 'Q' in the camera window to quit.
+2026-05-25 21:57:07,649 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:08,650 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:09,651 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:10,653 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:11,654 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:12,656 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:13,656 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:14,658 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:15,659 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:16,660 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:17,661 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:18,662 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-25 21:57:37,284 [INFO] EyeMouse.main: Initialising Eye Controlled Virtual Mouse …
+2026-05-25 21:57:37,285 [INFO] EyeMouse.main: Screen resolution: 1440×900
+2026-05-25 21:57:38,740 [INFO] EyeMouse.main: Camera opened: 640×480 @ 30 fps
+2026-05-25 21:57:38,787 [INFO] EyeMouse.main: All subsystems ready.
+2026-05-25 21:57:38,787 [INFO] EyeMouse.main: No calibration found. Press 'C' to calibrate for best accuracy.
+2026-05-25 21:57:38,787 [INFO] EyeMouse.main: Starting main loop. Press 'Q' in the camera window to quit.
+2026-05-25 21:57:39,719 [INFO] EyeMouse.main: Single blink → left click
+2026-05-25 21:57:47,326 [INFO] EyeMouse.main: Single blink → left click
+2026-05-25 21:57:54,357 [INFO] EyeMouse.main: Single blink → left click
+2026-05-25 21:57:54,690 [INFO] EyeMouse.main: Double blink → double click
+2026-05-25 21:58:01,155 [INFO] EyeMouse.main: Single blink → left click
+2026-05-25 21:58:06,199 [INFO] EyeMouse.main: Smoothers reset.
+2026-05-25 21:58:20,914 [INFO] EyeMouse.main: Shutting down …
+2026-05-25 21:58:21,025 [INFO] EyeMouse.main: Goodbye.

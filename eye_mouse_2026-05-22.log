@@ -1,0 +1,81 @@
+2026-05-22 00:07:59,330 [INFO] EyeMouse.main: Initialising Eye Controlled Virtual Mouse …
+2026-05-22 00:07:59,331 [INFO] EyeMouse.main: Screen resolution: 1440×900
+2026-05-22 00:07:59,473 [ERROR] EyeMouse.main: Cannot open camera (index 0). Check CAMERA_INDEX in config/settings.py
+2026-05-22 00:11:18,931 [INFO] EyeMouse.main: Initialising Eye Controlled Virtual Mouse …
+2026-05-22 00:11:18,931 [INFO] EyeMouse.main: Screen resolution: 1440×900
+2026-05-22 00:11:22,663 [INFO] EyeMouse.main: Camera opened: 640×480 @ 30 fps
+2026-05-22 00:11:22,712 [INFO] EyeMouse.main: All subsystems ready.
+2026-05-22 00:11:22,712 [INFO] EyeMouse.main: No calibration found. Press 'C' to calibrate for best accuracy.
+2026-05-22 00:11:22,712 [INFO] EyeMouse.main: Starting main loop. Press 'Q' in the camera window to quit.
+2026-05-22 00:11:25,265 [INFO] EyeMouse.main: Single blink → left click
+2026-05-22 00:11:34,636 [INFO] EyeMouse.main: Single blink → left click
+2026-05-22 00:11:57,566 [INFO] EyeMouse.main: Single blink → left click
+2026-05-22 00:12:29,488 [INFO] EyeMouse.main: Single blink → left click
+2026-05-22 00:13:20,002 [INFO] EyeMouse.main: Single blink → left click
+2026-05-22 00:13:22,968 [INFO] EyeMouse.main: Single blink → left click
+2026-05-22 00:14:26,444 [INFO] EyeMouse.main: Shutting down …
+2026-05-22 00:14:26,662 [INFO] EyeMouse.main: Goodbye.
+2026-05-22 00:18:14,347 [INFO] EyeMouse.main: Initialising Eye Controlled Virtual Mouse …
+2026-05-22 00:18:14,347 [INFO] EyeMouse.main: Screen resolution: 1440×900
+2026-05-22 00:18:16,975 [INFO] EyeMouse.main: Camera opened: 640×480 @ 30 fps
+2026-05-22 00:18:17,071 [INFO] EyeMouse.main: All subsystems ready.
+2026-05-22 00:18:17,071 [INFO] EyeMouse.main: No calibration found. Press 'C' to calibrate for best accuracy.
+2026-05-22 00:18:17,071 [INFO] EyeMouse.main: Starting main loop. Press 'Q' in the camera window to quit.
+2026-05-22 00:18:27,817 [INFO] EyeMouse.main: Shutting down …
+2026-05-22 00:18:27,839 [INFO] EyeMouse.main: Goodbye.
+2026-05-22 00:18:31,408 [INFO] EyeMouse.main: Initialising Eye Controlled Virtual Mouse …
+2026-05-22 00:18:31,408 [INFO] EyeMouse.main: Screen resolution: 1440×900
+2026-05-22 00:18:33,654 [INFO] EyeMouse.main: Camera opened: 640×480 @ 30 fps
+2026-05-22 00:18:33,721 [INFO] EyeMouse.main: All subsystems ready.
+2026-05-22 00:18:33,721 [INFO] EyeMouse.main: No calibration found. Press 'C' to calibrate for best accuracy.
+2026-05-22 00:18:33,721 [INFO] EyeMouse.main: Starting main loop. Press 'Q' in the camera window to quit.
+2026-05-22 00:18:34,790 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:46,032 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:47,034 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:48,035 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:49,037 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:50,038 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:51,040 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:52,041 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:53,043 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:54,044 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:55,045 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:56,047 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:57,048 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:58,049 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:18:59,051 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:00,052 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:01,055 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:02,055 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:03,057 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:04,059 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:05,061 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:06,062 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:07,064 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:08,065 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:09,066 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:10,068 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:11,069 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:12,071 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:13,072 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:14,073 [WARNING] EyeMouse.main: Failed to read frame — skipping.
+2026-05-22 00:19:18,488 [INFO] EyeMouse.main: Initialising Eye Controlled Virtual Mouse …
+2026-05-22 00:19:18,488 [INFO] EyeMouse.main: Screen resolution: 1440×900
+2026-05-22 00:19:19,890 [INFO] EyeMouse.main: Camera opened: 640×480 @ 30 fps
+2026-05-22 00:19:19,916 [INFO] EyeMouse.main: All subsystems ready.
+2026-05-22 00:19:19,917 [INFO] EyeMouse.main: No calibration found. Press 'C' to calibrate for best accuracy.
+2026-05-22 00:19:19,917 [INFO] EyeMouse.main: Starting main loop. Press 'Q' in the camera window to quit.
+2026-05-22 00:19:20,633 [INFO] EyeMouse.main: Single blink → left click
+2026-05-22 00:19:24,975 [INFO] EyeMouse.main: Single blink → left click
+2026-05-22 00:19:35,092 [INFO] EyeMouse.main: Shutting down …
+2026-05-22 00:19:35,238 [INFO] EyeMouse.main: Goodbye.
+2026-05-22 12:37:09,486 [INFO] EyeMouse.main: Initialising Eye Controlled Virtual Mouse …
+2026-05-22 12:37:09,486 [INFO] EyeMouse.main: Screen resolution: 1440×900
+2026-05-22 12:37:10,975 [INFO] EyeMouse.main: Camera opened: 640×480 @ 30 fps
+2026-05-22 12:37:11,024 [INFO] EyeMouse.main: All subsystems ready.
+2026-05-22 12:37:11,024 [INFO] EyeMouse.main: No calibration found. Press 'C' to calibrate for best accuracy.
+2026-05-22 12:37:11,024 [INFO] EyeMouse.main: Starting main loop. Press 'Q' in the camera window to quit.
+2026-05-22 12:37:46,213 [INFO] EyeMouse.main: Single blink → left click
+2026-05-22 12:37:50,078 [INFO] EyeMouse.main: Single blink → left click
+2026-05-22 12:37:59,053 [INFO] EyeMouse.main: Shutting down …
+2026-05-22 12:37:59,155 [INFO] EyeMouse.main: Goodbye.
